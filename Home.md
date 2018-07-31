@@ -1,0 +1,3 @@
+- a mobile app to view statistics and status
+- app platform
+- git hosting
